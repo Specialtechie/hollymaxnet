@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Holly MaX Networking and Services Ltd.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div onclick="window.location.href='index.html'" class="flex items-center gap-3 cursor-pointer">
+                <div class="w-11 h-11 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-3xl">HM</div>
+                <div>
+                    <h1 class="text-2xl font-black tracking-tighter">Holly MaX</h1>
+                    <p class="text-xs text-zinc-500 -mt-1">NETWORKING & SERVICES LTD.</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="services.html" class="nav-link">SERVICES</a>
+                <a href="installations.html" class="nav-link">INSTALLATIONS</a>
+                <a href="contact.html" class="nav-link active">CONTACT</a>
+            </nav>
+            
+            <a href="https://wa.me/2347038014183" target="_blank" 
+               class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-2xl flex items-center gap-2 font-medium transition">
+                <i class="fab fa-whatsapp text-lg"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="bg-zinc-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-black tracking-tighter mb-4">Contact Us</h1>
+            <p class="text-xl text-zinc-400 max-w-xl mx-auto">
+                Ready to start your project? We're here to help.
+            </p>
+        </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-5 gap-16">
+        
+        <!-- Contact Information -->
+        <div class="md:col-span-2 space-y-10">
+            <div>
+                <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                
+                <div class="space-y-8">
+                    <div class="flex gap-5">
+                        <i class="fas fa-map-marker-alt text-3xl text-orange-500 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Our Location</p>
+                            <p class="text-zinc-600">No 3 Oshitelu Street,<br>Ikeja, Lagos State, Nigeria</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <i class="fas fa-phone text-3xl text-orange-500 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Call Us</p>
+                            <p class="text-zinc-600">
+                                <a href="tel:+2347038014183" class="hover:text-orange-600">+234 703 801 4183</a><br>
+                                <a href="tel:+2348072923348" class="hover:text-orange-600">+234 807 292 3348</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <i class="fas fa-envelope text-3xl text-orange-500 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Email Us</p>
+                            <a href="mailto:contact@hollymaxnetworking.com.ng" 
+                               class="text-zinc-600 hover:text-orange-600">contact@hollymaxnetworking.com.ng</a>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <i class="fas fa-clock text-3xl text-orange-500 mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-lg">Business Hours</p>
+                            <p class="text-zinc-600">Monday - Friday: 9:00 AM - 7:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="md:col-span-3 bg-white p-10 rounded-3xl shadow-sm">
+            <h3 class="text-3xl font-bold mb-8">Send us a Message</h3>
+            
+            <form onsubmit="handleSubmit(event)" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Full Name <span class="text-red-500">*</span></label>
+                        <input type="text" id="name" required
+                               class="w-full px-6 py-4 rounded-2xl border border-zinc-200 focus:outline-none focus:border-orange-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Email Address <span class="text-red-500">*</span></label>
+                        <input type="email" id="email" required
+                               class="w-full px-6 py-4 rounded-2xl border border-zinc-200 focus:outline-none focus:border-orange-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium mb-2">Phone Number</label>
+                    <input type="tel" id="phone"
+                           class="w-full px-6 py-4 rounded-2xl border border-zinc-200 focus:outline-none focus:border-orange-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium mb-2">Service Interested In</label>
+                    <select id="service" 
+                            class="w-full px-6 py-4 rounded-2xl border border-zinc-200 focus:outline-none focus:border-orange-500">
+                        <option value="">Select a service...</option>
+                        <option>Networking Installation</option>
+                        <option>CCTV Camera Installation</option>
+                        <option>LAN Phone / Intercom</option>
+                        <option>Access Door Control</option>
+                        <option>Solar Installation</option>
+                        <option>ATM Machine Support</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium mb-2">Message <span class="text-red-500">*</span></label>
+                    <textarea id="message" rows="6" required
+                        class="w-full px-6 py-4 rounded-3xl border border-zinc-200 focus:outline-none focus:border-orange-500 resize-none"></textarea>
+                </div>
+
+                <button type="submit" 
+                        class="w-full bg-orange-500 hover:bg-orange-600 text-white py-5 rounded-2xl font-semibold text-lg transition">
+                    SEND MESSAGE
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-900 text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-4xl">HM</div>
+                        <div>
+                            <h2 class="text-3xl font-black tracking-tighter">Holly MaX</h2>
+                            <p class="text-orange-400 text-sm">NETWORKING & SERVICES LTD.</p>
+                        </div>
+                    </div>
+                    <p class="text-zinc-400 max-w-md">
+                        Delivering professional networking, security, and power solutions across Lagos with excellence and reliability.
+                    </p>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Quick Links</h4>
+                    <div class="space-y-3 text-zinc-400">
+                        <p><a href="services.html" class="hover:text-white">Our Services</a></p>
+                        <p><a href="installations.html" class="hover:text-white">Recent Installations</a></p>
+                        <p><a href="contact.html" class="hover:text-white">Contact Us</a></p>
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Services</h4>
+                    <div class="space-y-3 text-zinc-400 text-sm">
+                        <p>Networking Installation</p>
+                        <p>CCTV Installation</p>
+                        <p>LAN Phone System</p>
+                        <p>Access Control</p>
+                        <p>Solar Installation</p>
+                        <p>ATM Support</p>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="font-semibold text-lg mb-6">Get In Touch</h4>
+                    <div class="space-y-5 text-zinc-400">
+                        <div class="flex gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-orange-500"></i>
+                            <div>No 3 Oshitelu Street,<br>Ikeja, Lagos State</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-phone mt-1 text-orange-500"></i>
+                            <div>+234 703 801 4183<br>+234 807 292 3348</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-envelope mt-1 text-orange-500"></i>
+                            <a href="mailto:contact@hollymaxnetworking.com.ng" class="hover:text-white">contact@hollymaxnetworking.com.ng</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- IMAGE MODAL -->
+    <div id="modal" class="hidden fixed inset-0 bg-black/90 z-50 flex items-center justify-center p-4">
+        <div class="max-w-4xl w-full relative">
+            <button onclick="closeModal()" class="absolute -top-12 right-4 text-white text-5xl hover:text-orange-400">×</button>
+            <img id="modalImage" src="" class="w-full rounded-3xl shadow-2xl" alt="">
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

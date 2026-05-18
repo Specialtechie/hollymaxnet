@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Holly MaX Networking and Services Ltd.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div onclick="window.location.href='index.html'" class="flex items-center gap-3 cursor-pointer">
+                <div class="w-11 h-11 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-3xl">HM</div>
+                <div>
+                    <h1 class="text-2xl font-black tracking-tighter">Holly MaX</h1>
+                    <p class="text-xs text-zinc-500 -mt-1">NETWORKING & SERVICES LTD.</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="services.html" class="nav-link active">SERVICES</a>
+                <a href="installations.html" class="nav-link">INSTALLATIONS</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </nav>
+            
+            <a href="https://wa.me/2347038014183" target="_blank" 
+               class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-2xl flex items-center gap-2 font-medium transition">
+                <i class="fab fa-whatsapp text-lg"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- SERVICES HERO -->
+    <section class="bg-slate-50 py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-black tracking-tighter mb-4">What We Offer ?</h1>
+            <p class="text-zinc-600 max-w-2xl mx-auto text-lg">
+                Professional engineering solutions for security, connectivity, and power needs across Lagos.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES LIST -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 space-y-24">
+
+            <!-- Service 1 -->
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <img src="assets/images/network.jpeg" alt="Networking Installation" 
+                         class="rounded-3xl shadow-2xl w-full">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">NETWORKING INSTALLATION</h2>
+                    <p class="text-zinc-600 text-lg leading-relaxed">
+                        Structured cabling, LAN/WAN setup, fiber optics, router configuration, and complete network infrastructure 
+                        for offices, homes, and industrial facilities.
+                    </p>
+                    <ul class="mt-8 space-y-3 text-zinc-600">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Structured Cabling</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Wireless Networking</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Fiber Optics Installation</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Network Optimization</li>
+                    </ul>
+                    <a href="contact.html" class="inline-block mt-10 bg-orange-500 hover:bg-orange-600 text-white px-10 py-4 rounded-2xl font-semibold">
+                        Request Quote
+                    </a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="lg:order-2">
+                    <img src="assets/images/cctv.jpeg" alt="CCTV Installation" 
+                         class="rounded-3xl shadow-2xl w-full">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">CAMERA INSTALLATION (CCTV)</h2>
+                    <p class="text-zinc-600 text-lg leading-relaxed">
+                        High-definition IP cameras, NVR/DVR systems, remote monitoring, and AI-powered surveillance solutions.
+                    </p>
+                    <ul class="mt-8 space-y-3 text-zinc-600">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> 4K IP Cameras</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Remote Mobile Access</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Night Vision & Motion Detection</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> 24/7 Recording</li>
+                    </ul>
+                    <a href="contact.html" class="inline-block mt-10 bg-orange-500 hover:bg-orange-600 text-white px-10 py-4 rounded-2xl font-semibold">
+                        Request Quote
+                    </a>
+                </div>
+            </div>
+
+            <!-- You can continue adding the remaining services similarly -->
+            <!-- LAN Phone, Access Control, Solar, ATM -->
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-orange-600 py-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-6">Ready to Secure & Connect Your Business?</h2>
+            <p class="text-xl mb-10">Get a professional site survey and customized solution today.</p>
+            <a href="contact.html" class="inline-block bg-white text-orange-600 hover:bg-orange-50 px-12 py-5 rounded-2xl font-semibold text-lg">
+                Book A Site Survey
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-900 text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-4xl">HM</div>
+                        <div>
+                            <h2 class="text-3xl font-black tracking-tighter">Holly MaX</h2>
+                            <p class="text-orange-400 text-sm">NETWORKING & SERVICES LTD.</p>
+                        </div>
+                    </div>
+                    <p class="text-zinc-400 max-w-md">
+                        Delivering professional networking, security, and power solutions across Lagos with excellence and reliability.
+                    </p>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Quick Links</h4>
+                    <div class="space-y-3 text-zinc-400">
+                        <p><a href="services.html" class="hover:text-white">Our Services</a></p>
+                        <p><a href="installations.html" class="hover:text-white">Recent Installations</a></p>
+                        <p><a href="contact.html" class="hover:text-white">Contact Us</a></p>
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Services</h4>
+                    <div class="space-y-3 text-zinc-400 text-sm">
+                        <p>Networking Installation</p>
+                        <p>CCTV Installation</p>
+                        <p>LAN Phone System</p>
+                        <p>Access Control</p>
+                        <p>Solar Installation</p>
+                        <p>ATM Support</p>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h4 class="font-semibold text-lg mb-6">Get In Touch</h4>
+                    <div class="space-y-5 text-zinc-400">
+                        <div class="flex gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-orange-500"></i>
+                            <div>No 3 Oshitelu Street,<br>Ikeja, Lagos State</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-phone mt-1 text-orange-500"></i>
+                            <div>+234 703 801 4183<br>+234 807 292 3348</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-envelope mt-1 text-orange-500"></i>
+                            <a href="mailto:contact@hollymaxnetworking.com.ng" class="hover:text-white">contact@hollymaxnetworking.com.ng</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

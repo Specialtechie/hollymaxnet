@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    color: #27272a;
+}
+
+/* ====================== HERO ====================== */
+.hero-bg {
+     background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.65)), 
+                              url('https://picsum.photos/id/1015/2000/1200');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 80px;           /* Added top padding */
+    padding-bottom: 80px;        /* Added bottom padding */
+    min-height: 85vh;            /* Increased height slightly for better breathing room */
+    display: flex;
+    align-items: center;
+}
+
+
+/* ====================== NAVIGATION ====================== */
+.nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+    color: #27272a;
+    text-decoration: none;
+}
+
+.nav-link:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2.5px;
+    bottom: -6px;
+    left: 0;
+    background-color: #f97316;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover:after,
+.nav-link.active:after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #f97316;
+}
+
+/* ====================== CARDS ====================== */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #f1f5f9;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+    border-color: #fed7aa;
+}
+
+/* ====================== GALLERY ====================== */
+.gallery-img {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.gallery-img:hover {
+    transform: scale(1.06);
+}
+
+/* ====================== BUTTONS ====================== */
+.btn-primary {
+    background-color: #f97316;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+}
+
+/* ====================== FOOTER ====================== */
+footer a:hover {
+    color: #fb923c;
+}
+
+/* ====================== RESPONSIVE ====================== */
+@media (max-width: 768px) {
+    .hero-bg {
+        background-attachment: scroll;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* ====================== UTILITY ====================== */
+.shadow-card {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.text-balance {
+    text-wrap: balance;
+}

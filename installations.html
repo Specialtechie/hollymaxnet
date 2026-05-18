@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Installations - Holly MaX Networking and Services Ltd.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div onclick="window.location.href='index.html'" class="flex items-center gap-3 cursor-pointer">
+                <div class="w-11 h-11 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-3xl">HM</div>
+                <div>
+                    <h1 class="text-2xl font-black tracking-tighter">Holly MaX</h1>
+                    <p class="text-xs text-zinc-500 -mt-1">NETWORKING & SERVICES LTD.</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="services.html" class="nav-link">SERVICES</a>
+                <a href="installations.html" class="nav-link active">INSTALLATIONS</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </nav>
+            
+            <a href="https://wa.me/2347038014183" target="_blank" 
+               class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-2xl flex items-center gap-2 font-medium transition">
+                <i class="fab fa-whatsapp text-lg"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- PAGE HERO -->
+    <section class="bg-zinc-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-black tracking-tighter mb-4">RECENT INSTALLATIONS</h1>
+            <p class="text-xl text-zinc-400 max-w-2xl mx-auto">
+                Proud projects delivered with excellence across Lagos and beyond
+            </p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div onclick="enlargeImage(this)" class="gallery-img group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl shadow-xl">
+                        <img src="assets/images/post1.jpeg" alt="Corporate Networking Project" 
+                             class="w-full h-80 object-cover transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h3 class="font-semibold">Corporate Office Networking</h3>
+                        <p class="text-sm text-zinc-500">Ikeja • March 2026</p>
+                    </div>
+                </div>
+
+                <div onclick="enlargeImage(this)" class="gallery-img group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl shadow-xl">
+                        <img src="assets/images/cctvv.jpeg" alt="CCTV Installation" 
+                             class="w-full h-80 object-cover transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h3 class="font-semibold">Commercial Complex CCTV</h3>
+                        <p class="text-sm text-zinc-500">Victoria Island • February 2026</p>
+                    </div>
+                </div>
+
+                <div onclick="enlargeImage(this)" class="gallery-img group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl shadow-xl">
+                        <img src="assets/images/inverter.jpeg" alt="Solar Installation" 
+                             class="w-full h-80 object-cover transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h3 class="font-semibold">Solar Power Backup System</h3>
+                        <p class="text-sm text-zinc-500">Lekki • January 2026</p>
+                    </div>
+                </div>
+
+                <div onclick="enlargeImage(this)" class="gallery-img group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl shadow-xl">
+                        <img src="assets/images/securitydoor.jpeg" alt="Access Control" 
+                             class="w-full h-80 object-cover transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="mt-4 px-2">
+                        <h3 class="font-semibold">Smart Access Control System</h3>
+                        <p class="text-sm text-zinc-500">Ikoyi • December 2025</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="bg-orange-600 py-20 text-white text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-6">Have a Similar Project in Mind?</h2>
+            <p class="text-xl mb-10">Let us deliver the same quality and professionalism to your next project.</p>
+            <a href="contact.html" 
+               class="inline-block bg-white text-orange-600 hover:bg-orange-50 px-12 py-5 rounded-2xl font-semibold text-lg transition">
+                Discuss Your Project
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-900 text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-orange-600 rounded-2xl flex items-center justify-center text-white font-black text-4xl">HM</div>
+                        <div>
+                            <h2 class="text-3xl font-black tracking-tighter">Holly MaX</h2>
+                            <p class="text-orange-400 text-sm">NETWORKING & SERVICES LTD.</p>
+                        </div>
+                    </div>
+                    <p class="text-zinc-400 max-w-md">
+                        Delivering professional networking, security, and power solutions across Lagos with excellence and reliability.
+                    </p>
+                </div>
+                
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Quick Links</h4>
+                    <div class="space-y-3 text-zinc-400">
+                        <p><a href="index.html" class="hover:text-white">Home</a></p>
+                        <p><a href="services.html" class="hover:text-white">Services</a></p>
+                        <p><a href="installations.html" class="hover:text-white">Installations</a></p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold text-lg mb-6">Services</h4>
+                    <div class="space-y-3 text-zinc-400 text-sm">
+                        <p>Networking Installation</p>
+                        <p>CCTV Installation</p>
+                        <p>LAN Phone System</p>
+                        <p>Access Control</p>
+                        <p>Solar Installation</p>
+                        <p>ATM Support</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3">
+                    <h4 class="font-semibold text-lg mb-6">Contact Info</h4>
+                    <div class="space-y-5 text-zinc-400">
+                        <div class="flex gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-orange-500"></i>
+                            <div>No 3 Oshitelu Street,<br>Ikeja, Lagos State</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-phone mt-1 text-orange-500"></i>
+                            <div>+234 703 801 4183<br>+234 807 292 3348</div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i class="fas fa-envelope mt-1 text-orange-500"></i>
+                            <a href="mailto:contact@hollymaxnetworking.com.ng" class="hover:text-white">contact@hollymaxnetworking.com.ng</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- IMAGE MODAL -->
+    <div id="modal" class="hidden fixed inset-0 bg-black/90 z-50 flex items-center justify-center p-4">
+        <div class="max-w-5xl w-full relative">
+            <button onclick="closeModal()" class="absolute -top-12 right-4 text-white text-5xl hover:text-orange-400">×</button>
+            <img id="modalImage" src="" class="w-full rounded-3xl shadow-2xl" alt="">
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
